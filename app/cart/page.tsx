@@ -70,7 +70,7 @@ export default function Cart() {
                           <div className="relative">
                             <img 
                               src={item.image} 
-                              alt={item.name}
+                              alt={item.title}
                               className="w-28 h-28 object-cover rounded-xl shadow-md group-hover:shadow-lg transition-shadow duration-300"
                             />
                             <div className="absolute -top-2 -right-2 w-6 h-6 bg-amber-500 text-white text-xs rounded-full flex items-center justify-center font-bold">
