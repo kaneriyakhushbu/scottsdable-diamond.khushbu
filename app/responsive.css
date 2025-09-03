@@ -1,0 +1,332 @@
+/* Mobile First Responsive Design */
+/* Base styles for mobile (320px+) */
+
+/* Extra Small devices (phones, 320px and up) */
+@media (min-width: 320px) {
+  .container-responsive {
+    padding: 0 1rem;
+    max-width: 100%;
+  }
+  
+  .text-responsive {
+    font-size: clamp(0.875rem, 2.5vw, 1rem);
+    line-height: 1.5;
+  }
+  
+  .btn-responsive {
+    padding: 0.75rem 1.25rem;
+    font-size: clamp(0.875rem, 2.5vw, 1rem);
+    min-height: 44px;
+    width: 100%;
+  }
+  
+  .heading-responsive {
+    font-size: clamp(1.5rem, 5vw, 2rem);
+    line-height: 1.2;
+  }
+  
+  .grid-responsive {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  
+  .card-responsive {
+    padding: 1rem;
+    border-radius: 0.75rem;
+  }
+}
+
+/* Small devices (landscape phones, 576px and up) */
+@media (min-width: 576px) {
+  .container-responsive {
+    padding: 0 1.5rem;
+  }
+  
+  .btn-responsive {
+    width: auto;
+    min-width: 120px;
+  }
+  
+  .grid-responsive {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.25rem;
+  }
+  
+  .heading-responsive {
+    font-size: clamp(2rem, 6vw, 2.5rem);
+  }
+}
+
+/* Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) {
+  .container-responsive {
+    padding: 0 2rem;
+    max-width: 768px;
+    margin: 0 auto;
+  }
+  
+  .text-responsive {
+    font-size: clamp(1rem, 2.5vw, 1.125rem);
+  }
+  
+  .grid-responsive {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+  }
+  
+  .card-responsive {
+    padding: 1.5rem;
+  }
+  
+  .heading-responsive {
+    font-size: clamp(2.5rem, 6vw, 3rem);
+  }
+  
+  .hero-responsive {
+    min-height: 70vh;
+  }
+}
+
+/* Large devices (desktops, 1024px and up) */
+@media (min-width: 1024px) {
+  .container-responsive {
+    max-width: 1024px;
+    padding: 0 2rem;
+  }
+  
+  .grid-responsive {
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2rem;
+  }
+  
+  .card-responsive {
+    padding: 2rem;
+  }
+  
+  .heading-responsive {
+    font-size: clamp(3rem, 5vw, 4rem);
+  }
+  
+  .hero-responsive {
+    min-height: 80vh;
+  }
+}
+
+/* Extra large devices (large desktops, 1280px and up) */
+@media (min-width: 1280px) {
+  .container-responsive {
+    max-width: 1280px;
+  }
+  
+  .grid-responsive {
+    gap: 2.5rem;
+  }
+  
+  .heading-responsive {
+    font-size: clamp(3.5rem, 4vw, 5rem);
+  }
+}
+
+/* Extra extra large devices (1536px and up) */
+@media (min-width: 1536px) {
+  .container-responsive {
+    max-width: 1536px;
+  }
+  
+  .grid-responsive {
+    gap: 3rem;
+  }
+}
+
+/* Ultra wide screens (1920px and up) */
+@media (min-width: 1920px) {
+  .container-responsive {
+    max-width: 1800px;
+  }
+}
+
+/* Touch device optimizations */
+@media (hover: none) and (pointer: coarse) {
+  .btn-responsive {
+    min-height: 48px;
+    min-width: 48px;
+    padding: 0.875rem 1.5rem;
+  }
+  
+  .touch-target {
+    padding: 1rem;
+    min-height: 44px;
+    min-width: 44px;
+  }
+  
+  .nav-item-touch {
+    padding: 1rem 1.5rem;
+    font-size: 1.125rem;
+  }
+  
+  .card-touch {
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+  }
+  
+  /* Increase tap targets for better accessibility */
+  .mobile-menu-item {
+    min-height: 56px;
+    padding: 1rem 1.5rem;
+  }
+}
+
+/* High DPI displays */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+  .image-responsive {
+    image-rendering: -webkit-optimize-contrast;
+    image-rendering: crisp-edges;
+  }
+}
+
+/* Print styles */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  
+  .print-friendly {
+    background: white !important;
+    color: black !important;
+  }
+}
+
+/* Landscape orientation optimizations */
+@media (orientation: landscape) and (max-height: 500px) {
+  .landscape-adjust {
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+  }
+  
+  .hero-landscape {
+    min-height: 100vh;
+    padding: 2rem 0;
+  }
+  
+  .nav-landscape {
+    height: 60px;
+  }
+  
+  .mobile-menu-landscape {
+    max-height: calc(100vh - 60px);
+    overflow-y: auto;
+  }
+}
+
+/* Portrait orientation optimizations */
+@media (orientation: portrait) {
+  .portrait-stack {
+    flex-direction: column;
+  }
+  
+  .portrait-full-width {
+    width: 100%;
+  }
+}
+
+/* Reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  .dark-mode-responsive {
+    background-color: #1f2937;
+    color: #f9fafb;
+  }
+  
+  .dark-card {
+    background-color: #374151;
+    border-color: #4b5563;
+  }
+  
+  .dark-text {
+    color: #e5e7eb;
+  }
+  
+  .dark-border {
+    border-color: #4b5563;
+  }
+}
+
+/* High contrast mode */
+@media (prefers-contrast: high) {
+  .high-contrast {
+    border: 2px solid currentColor;
+  }
+  
+  .high-contrast-text {
+    font-weight: 600;
+  }
+}
+
+/* Container queries for modern browsers */
+@container (min-width: 320px) {
+  .container-query-responsive {
+    padding: 1rem;
+  }
+}
+
+@container (min-width: 768px) {
+  .container-query-responsive {
+    padding: 2rem;
+  }
+}
+
+/* Flexible layouts */
+.flex-responsive {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+@media (min-width: 768px) {
+  .flex-responsive {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+/* Responsive images */
+.img-responsive {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 0.5rem;
+}
+
+/* Responsive typography scale */
+.text-fluid-xs { font-size: clamp(0.75rem, 1.5vw, 0.875rem); }
+.text-fluid-sm { font-size: clamp(0.875rem, 2vw, 1rem); }
+.text-fluid-base { font-size: clamp(1rem, 2.5vw, 1.125rem); }
+.text-fluid-lg { font-size: clamp(1.125rem, 3vw, 1.25rem); }
+.text-fluid-xl { font-size: clamp(1.25rem, 3.5vw, 1.5rem); }
+.text-fluid-2xl { font-size: clamp(1.5rem, 4vw, 2rem); }
+.text-fluid-3xl { font-size: clamp(2rem, 5vw, 3rem); }
+.text-fluid-4xl { font-size: clamp(2.5rem, 6vw, 4rem); }
+.text-fluid-5xl { font-size: clamp(3rem, 7vw, 5rem); }
+
+/* Responsive spacing */
+.space-fluid-xs { margin: clamp(0.25rem, 1vw, 0.5rem); }
+.space-fluid-sm { margin: clamp(0.5rem, 2vw, 1rem); }
+.space-fluid-md { margin: clamp(1rem, 3vw, 1.5rem); }
+.space-fluid-lg { margin: clamp(1.5rem, 4vw, 2rem); }
+.space-fluid-xl { margin: clamp(2rem, 5vw, 3rem); }
+
+/* Responsive padding */
+.p-fluid-xs { padding: clamp(0.25rem, 1vw, 0.5rem); }
+.p-fluid-sm { padding: clamp(0.5rem, 2vw, 1rem); }
+.p-fluid-md { padding: clamp(1rem, 3vw, 1.5rem); }
+.p-fluid-lg { padding: clamp(1.5rem, 4vw, 2rem); }
+.p-fluid-xl { padding: clamp(2rem, 5vw, 3rem); }
